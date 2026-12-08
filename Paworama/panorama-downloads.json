@@ -1,0 +1,467 @@
+{
+  "version": 1,
+  "maxWidth": 8192,
+  "quality": 94,
+  "panoramas": [
+    {
+      "id": "venice-sunset",
+      "path": "assets/panoramas/venice-sunset.webp",
+      "url": "https://dl.polyhaven.org/file/ph-assets/HDRIs/extra/Tonemapped%20JPG/venice_sunset.jpg",
+      "sourceSha256": "1fde00d96f688a4a10cf76781d7e8f51295819d7ef242a74d85f029ddd9346be",
+      "sourceWidth": 8192,
+      "sourceHeight": 4096,
+      "width": 8192,
+      "height": 4096
+    },
+    {
+      "id": "colosseum",
+      "path": "assets/panoramas/colosseum.webp",
+      "url": "https://dl.polyhaven.org/file/ph-assets/HDRIs/extra/Tonemapped%20JPG/colosseum.jpg",
+      "sourceSha256": "4f94755266a6ac11e3272b0a1735904c92de544f79becb6f428a071b753b42bf",
+      "sourceWidth": 8192,
+      "sourceHeight": 4096,
+      "width": 8192,
+      "height": 4096
+    },
+    {
+      "id": "vatican-road",
+      "path": "assets/panoramas/vatican-road.webp",
+      "url": "https://dl.polyhaven.org/file/ph-assets/HDRIs/extra/Tonemapped%20JPG/vatican_road.jpg",
+      "sourceSha256": "791c9a7f96ae5af42a385f4c5688c4bd2ee17d7af809e308449aa835c87622c2",
+      "sourceWidth": 8192,
+      "sourceHeight": 4096,
+      "width": 8192,
+      "height": 4096
+    },
+    {
+      "id": "castel-st-angelo-roof",
+      "path": "assets/panoramas/castel-st-angelo-roof.webp",
+      "url": "https://dl.polyhaven.org/file/ph-assets/HDRIs/extra/Tonemapped%20JPG/castel_st_angelo_roof.jpg",
+      "sourceSha256": "6adf8b19ca8e841c5a766c359612e97e72ed8a8082a049799c1d8df8a2f27827",
+      "sourceWidth": 8192,
+      "sourceHeight": 4096,
+      "width": 8192,
+      "height": 4096
+    },
+    {
+      "id": "shanghai-bund",
+      "path": "assets/panoramas/shanghai-bund.webp",
+      "url": "https://dl.polyhaven.org/file/ph-assets/HDRIs/extra/Tonemapped%20JPG/shanghai_bund.jpg",
+      "sourceSha256": "8976e91394c6594b76f0cac3f7e0b667ff50dd6b035b5b9ada7e1da84478f589",
+      "sourceWidth": 8192,
+      "sourceHeight": 4096,
+      "width": 8192,
+      "height": 4096
+    },
+    {
+      "id": "zhengyang-gate",
+      "path": "assets/panoramas/zhengyang-gate.webp",
+      "url": "https://dl.polyhaven.org/file/ph-assets/HDRIs/extra/Tonemapped%20JPG/zhengyang_gate.jpg",
+      "sourceSha256": "2b1e62ebb9dca5cb65d48e50db3e972db680c2ba5f62e0c36279f815e9548f3a",
+      "sourceWidth": 8192,
+      "sourceHeight": 4096,
+      "width": 8192,
+      "height": 4096
+    },
+    {
+      "id": "shudu-lake",
+      "path": "assets/panoramas/shudu-lake.webp",
+      "url": "https://dl.polyhaven.org/file/ph-assets/HDRIs/extra/Tonemapped%20JPG/shudu_lake.jpg",
+      "sourceSha256": "a4db1e5edf79687215e3ab847d419aec8e9ce250529dda8db8b64b52300d7e8a",
+      "sourceWidth": 8192,
+      "sourceHeight": 4096,
+      "width": 8192,
+      "height": 4096
+    },
+    {
+      "id": "table-mountain-1",
+      "path": "assets/panoramas/table-mountain-1.webp",
+      "url": "https://dl.polyhaven.org/file/ph-assets/HDRIs/extra/Tonemapped%20JPG/table_mountain_1.jpg",
+      "sourceSha256": "95d6ed3150c1c879b9149aa8924288e4994825366c546ec40e1cf5db4273b271",
+      "sourceWidth": 8192,
+      "sourceHeight": 4096,
+      "width": 8192,
+      "height": 4096
+    },
+    {
+      "id": "chapmans-drive",
+      "path": "assets/panoramas/chapmans-drive.webp",
+      "url": "https://dl.polyhaven.org/file/ph-assets/HDRIs/extra/Tonemapped%20JPG/chapmans_drive.jpg",
+      "sourceSha256": "3cfe17197f52edd613833a28690bcaef365bf54268b34b91bf3e3afe5b42365e",
+      "sourceWidth": 8192,
+      "sourceHeight": 4096,
+      "width": 8192,
+      "height": 4096
+    },
+    {
+      "id": "fish-hoek-beach",
+      "path": "assets/panoramas/fish-hoek-beach.webp",
+      "url": "https://dl.polyhaven.org/file/ph-assets/HDRIs/extra/Tonemapped%20JPG/fish_hoek_beach.jpg",
+      "sourceSha256": "953154daf7c0ab7f9ff5ffc3743de021d5922bd4287e58290ef4f9702c5c2d77",
+      "sourceWidth": 8192,
+      "sourceHeight": 4096,
+      "width": 8192,
+      "height": 4096
+    },
+    {
+      "id": "secluded-beach",
+      "path": "assets/panoramas/secluded-beach.webp",
+      "url": "https://dl.polyhaven.org/file/ph-assets/HDRIs/extra/Tonemapped%20JPG/secluded_beach.jpg",
+      "sourceSha256": "32d8c1b2d8a738c6b1cf34e3090aa7b388df1b31b962a2d2c7cfd3021852f1af",
+      "sourceWidth": 8192,
+      "sourceHeight": 4096,
+      "width": 8192,
+      "height": 4096
+    },
+    {
+      "id": "pizzo-pernice",
+      "path": "assets/panoramas/pizzo-pernice.webp",
+      "url": "https://dl.polyhaven.org/file/ph-assets/HDRIs/extra/Tonemapped%20JPG/pizzo_pernice.jpg",
+      "sourceSha256": "3cf28ea9b1f24ff5e8d61715d8a4a6630f533bbfeabbfeef693b154678c62eac",
+      "sourceWidth": 8192,
+      "sourceHeight": 4096,
+      "width": 8192,
+      "height": 4096
+    },
+    {
+      "id": "alps-field",
+      "path": "assets/panoramas/alps-field.webp",
+      "url": "https://dl.polyhaven.org/file/ph-assets/HDRIs/extra/Tonemapped%20JPG/alps_field.jpg",
+      "sourceSha256": "bb653d6abf959bd0248853f59a146c9719c039307f8379f7a41ae428ac33b80c",
+      "sourceWidth": 8192,
+      "sourceHeight": 4096,
+      "width": 8192,
+      "height": 4096
+    },
+    {
+      "id": "hamburg-canal",
+      "path": "assets/panoramas/hamburg-canal.webp",
+      "url": "https://dl.polyhaven.org/file/ph-assets/HDRIs/extra/Tonemapped%20JPG/hamburg_canal.jpg",
+      "sourceSha256": "ebe6926363e9735ab87bd6bda61921b2a1ed723ee1a6ad14b0c5fd929c885d20",
+      "sourceWidth": 8192,
+      "sourceHeight": 4096,
+      "width": 8192,
+      "height": 4096
+    },
+    {
+      "id": "dresden-square",
+      "path": "assets/panoramas/dresden-square.webp",
+      "url": "https://dl.polyhaven.org/file/ph-assets/HDRIs/extra/Tonemapped%20JPG/dresden_square.jpg",
+      "sourceSha256": "f1f1f30b748595a3b101c970279afcb2f792d2013de0ed0225f0616975fb66a9",
+      "sourceWidth": 8192,
+      "sourceHeight": 4096,
+      "width": 8192,
+      "height": 4096
+    },
+    {
+      "id": "greenwich-park",
+      "path": "assets/panoramas/greenwich-park.webp",
+      "url": "https://dl.polyhaven.org/file/ph-assets/HDRIs/extra/Tonemapped%20JPG/greenwich_park.jpg",
+      "sourceSha256": "8be91f6a82567e232cb8bdb8f70ef219d6f88a9cdb559d913eae0c336b7cfc72",
+      "sourceWidth": 8192,
+      "sourceHeight": 4096,
+      "width": 8192,
+      "height": 4096
+    },
+    {
+      "id": "potsdamer-platz",
+      "path": "assets/panoramas/potsdamer-platz.webp",
+      "url": "https://dl.polyhaven.org/file/ph-assets/HDRIs/extra/Tonemapped%20JPG/potsdamer_platz.jpg",
+      "sourceSha256": "189be5125cf04c39b8f215562f1626fce31ae2018f369679bf0ce86c7728d918",
+      "sourceWidth": 8192,
+      "sourceHeight": 4096,
+      "width": 8192,
+      "height": 4096
+    },
+    {
+      "id": "palermo-square",
+      "path": "assets/panoramas/palermo-square.webp",
+      "url": "https://dl.polyhaven.org/file/ph-assets/HDRIs/extra/Tonemapped%20JPG/palermo_square.jpg",
+      "sourceSha256": "e9a7a70646060da8beb8d0b10d1aa43cdf5fe84af3d8eae3cd964c00dd0afa17",
+      "sourceWidth": 8192,
+      "sourceHeight": 4096,
+      "width": 8192,
+      "height": 4096
+    },
+    {
+      "id": "lauter-waterfall",
+      "path": "assets/panoramas/lauter-waterfall.webp",
+      "url": "https://dl.polyhaven.org/file/ph-assets/HDRIs/extra/Tonemapped%20JPG/lauter_waterfall.jpg",
+      "sourceSha256": "9e2387eeca82f668fe7aa88143bc069b2a070e97e4fb15e8c0d0e8b1eae28cb2",
+      "sourceWidth": 8192,
+      "sourceHeight": 4096,
+      "width": 8192,
+      "height": 4096
+    },
+    {
+      "id": "whipple-creek-regional-park-01",
+      "path": "assets/panoramas/whipple-creek-regional-park-01.webp",
+      "url": "https://dl.polyhaven.org/file/ph-assets/HDRIs/extra/Tonemapped%20JPG/whipple_creek_regional_park_01.jpg",
+      "sourceSha256": "8ddd2212ee3d310ded7c030d06ce18534c295677a5c5382446670b478df9af7f",
+      "sourceWidth": 8192,
+      "sourceHeight": 4096,
+      "width": 8192,
+      "height": 4096
+    },
+    {
+      "id": "drakensberg-solitary-mountain",
+      "path": "assets/panoramas/drakensberg-solitary-mountain.webp",
+      "url": "https://dl.polyhaven.org/file/ph-assets/HDRIs/extra/Tonemapped%20JPG/drakensberg_solitary_mountain.jpg",
+      "sourceSha256": "c755bd64a58d9d5f2a6376b7cccfd1ae40ac09ff1123121b7d7cbfb72077acc6",
+      "sourceWidth": 8192,
+      "sourceHeight": 4096,
+      "width": 8192,
+      "height": 4096
+    },
+    {
+      "id": "qwantani-sunset",
+      "path": "assets/panoramas/qwantani-sunset.webp",
+      "url": "https://dl.polyhaven.org/file/ph-assets/HDRIs/extra/Tonemapped%20JPG/qwantani_sunset.jpg",
+      "sourceSha256": "6a84e7a3e4a93dc4afaca022f3d8b4aeffb478a6611191e92d679370424878f2",
+      "sourceWidth": 8192,
+      "sourceHeight": 4096,
+      "width": 8192,
+      "height": 4096
+    },
+    {
+      "id": "dikhololo-sunset",
+      "path": "assets/panoramas/dikhololo-sunset.webp",
+      "url": "https://dl.polyhaven.org/file/ph-assets/HDRIs/extra/Tonemapped%20JPG/dikhololo_sunset.jpg",
+      "sourceSha256": "9e02cd29b220ed4b088f9b75f935f4bbe2f167afce9551caa539c6f7e2d26cb4",
+      "sourceWidth": 8192,
+      "sourceHeight": 4096,
+      "width": 8192,
+      "height": 4096
+    },
+    {
+      "id": "paris-eiffel",
+      "path": "assets/panoramas/paris-eiffel.webp",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/d/d1/Pont_de_Bir-Hakeim_and_the_Eiffel_Tower%2C_April_2007.jpg",
+      "sourceSha256": "140c6f8412941691e26d30ae4135d46559f1dbce2f825d1c7319f6296dcb6ee3",
+      "sourceWidth": 10000,
+      "sourceHeight": 5000,
+      "width": 8192,
+      "height": 4096
+    },
+    {
+      "id": "paris-louvre",
+      "path": "assets/panoramas/paris-louvre.webp",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/d/d6/Louvre_panosphere_20200303.jpg",
+      "sourceSha256": "c07ae92847f23d98687ef7b060e985f8e30b49dedb2142d00ea086fcf0460e95",
+      "sourceWidth": 12864,
+      "sourceHeight": 6432,
+      "width": 8192,
+      "height": 4096
+    },
+    {
+      "id": "paris-montmartre",
+      "path": "assets/panoramas/paris-montmartre.webp",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/f/f9/Parvis_du_Sacr%C3%A9-Coeur%2C_Paris_9_April_2007.jpg",
+      "sourceSha256": "6098e91f4a09f5fac341df9ce3375fd0dfddb664bb3bf8b59e04fbb53ec5bbb2",
+      "sourceWidth": 7500,
+      "sourceHeight": 3750,
+      "width": 7500,
+      "height": 3750
+    },
+    {
+      "id": "paris-notre-dame",
+      "path": "assets/panoramas/paris-notre-dame.webp",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/7/7b/Panorama_Notre-Dame_de_Paris.jpg",
+      "sourceSha256": "a7c038e689119122fd1237f0be57c6716677cf4d803e3f84c93ef88a729cb2ff",
+      "sourceWidth": 7500,
+      "sourceHeight": 3750,
+      "width": 7500,
+      "height": 3750
+    },
+    {
+      "id": "london-westminster",
+      "path": "assets/panoramas/london-westminster.webp",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/6/6f/Westminster_Bridge_panosphere_20250522.jpg",
+      "sourceSha256": "46d8beeb9d3da13b43e555d20e0624bb4e68655580c2696b6691d745c6992469",
+      "sourceWidth": 12750,
+      "sourceHeight": 6375,
+      "width": 8192,
+      "height": 4096
+    },
+    {
+      "id": "iceland-gullfoss",
+      "path": "assets/panoramas/iceland-gullfoss.webp",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/a/ab/Gullfoss_Waterfall_Iceland_360_degree_panorama_2026-02-06_09-25-21_1.jpg",
+      "sourceSha256": "239dd912e448f027ac3602d785e0b28bdc81632e6d45901b56fff9c7c1e22669",
+      "sourceWidth": 5760,
+      "sourceHeight": 2880,
+      "width": 5760,
+      "height": 2880
+    },
+    {
+      "id": "iceland-strokkur",
+      "path": "assets/panoramas/iceland-strokkur.webp",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/8/8d/Strokkur_Geysir_Iceland_360_degree_panorama_2026-02-06_07-59-00_1.jpg",
+      "sourceSha256": "8c26becabb11819bd500554ec6ac63c5a1d14f447f0a18d1c138591c1771b9d7",
+      "sourceWidth": 5760,
+      "sourceHeight": 2880,
+      "width": 5760,
+      "height": 2880
+    },
+    {
+      "id": "reykjavik",
+      "path": "assets/panoramas/reykjavik.webp",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/3/3c/Rainbow_Street_Reykjavik_Iceland_360_degree_panorama_2026-02-08_07-52-13_1.jpg",
+      "sourceSha256": "fa2bca6baa440607caead0abbef469dfc4749cad70c6bdde09e7155c6967451a",
+      "sourceWidth": 5760,
+      "sourceHeight": 2880,
+      "width": 5760,
+      "height": 2880
+    },
+    {
+      "id": "new-york",
+      "path": "assets/panoramas/new-york.webp",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/a/a3/Ground-Zero-Memorial-Photo-Sphere.jpg",
+      "sourceSha256": "650a92dfef399734f98c94407379bd604a12e179c144c7902c78558293024274",
+      "sourceWidth": 9728,
+      "sourceHeight": 4864,
+      "width": 8192,
+      "height": 4096
+    },
+    {
+      "id": "boston",
+      "path": "assets/panoramas/boston.webp",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/6/63/Boston_Public_Library_courtyard_photosphere.jpg",
+      "sourceSha256": "f1d2d1d6a7ae9b7b5a1a8f24916e1bc9691fdccc00061a9669141f97c32abea7",
+      "sourceWidth": 8704,
+      "sourceHeight": 4352,
+      "width": 8192,
+      "height": 4096
+    },
+    {
+      "id": "herman-lake",
+      "path": "assets/panoramas/herman-lake.webp",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/e/e3/Photosphere_of_Herman_Lake%2C_Colorado.jpg",
+      "sourceSha256": "90f21bbd29abf039ff938668c5542da31bd16ddc5371bb96b6232420a608808f",
+      "sourceWidth": 8704,
+      "sourceHeight": 4352,
+      "width": 8192,
+      "height": 4096
+    },
+    {
+      "id": "kohama-beach",
+      "path": "assets/panoramas/kohama-beach.webp",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/9/9b/Kohama_Island%2C_Coral_Beach_360-degree.jpg",
+      "sourceSha256": "be7ac5791c72343774400852090aa26b017e7fb0082dcd2082f50497d920776d",
+      "sourceWidth": 5952,
+      "sourceHeight": 2976,
+      "width": 5952,
+      "height": 2976
+    },
+    {
+      "id": "osaka",
+      "path": "assets/panoramas/osaka.webp",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/c/ca/View_from_Abeno_Harukas_2024_Jan_1_-_360_degree_panorama.jpeg",
+      "sourceSha256": "7ca038dcf21ea4c8eb420d77203c41f5f51ef8093aa6b073f91c45a3a85ceac5",
+      "sourceWidth": 5376,
+      "sourceHeight": 2688,
+      "width": 5376,
+      "height": 2688
+    },
+    {
+      "id": "akashi-bridge",
+      "path": "assets/panoramas/akashi-bridge.webp",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/1/15/Akashi-Kaikyo_Bridge%2C_Maritime_360-degree.jpg",
+      "sourceSha256": "ba1e33f127bfb1114081bfec161468542e0be30583712f19c77e5ff58e67c7fe",
+      "sourceWidth": 5952,
+      "sourceHeight": 2976,
+      "width": 5952,
+      "height": 2976
+    },
+    {
+      "id": "shymbulak",
+      "path": "assets/panoramas/shymbulak.webp",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/9/9f/%D0%90%D0%BB%D0%BC%D0%B0%D1%82%D1%8B%2C_%D0%A8%D1%8B%D0%BC%D0%B1%D1%83%D0%BB%D0%B0%D0%BA%2C_%D1%81%D1%84%D0%B5%D1%80%D0%BE%D0%BF%D0%B0%D0%BD%D0%BE%D1%80%D0%B0%D0%BC%D0%B0.jpg",
+      "sourceSha256": "88aac2430440afb26bc8daed472213385336945af2f6e0cd53c6a6e568bc365c",
+      "sourceWidth": 14400,
+      "sourceHeight": 7200,
+      "width": 8192,
+      "height": 4096
+    },
+    {
+      "id": "singing-dune",
+      "path": "assets/panoramas/singing-dune.webp",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/3/33/%D0%9A%D0%B5%D1%80%D0%B1%D1%83%D0%BB%D0%B0%D0%BA%D1%81%D0%BA%D0%B8%D0%B9_%D1%80%D0%B0%D0%B9%D0%BE%D0%BD%2C_%D0%BF%D0%BE%D1%8E%D1%89%D0%B8%D0%B9_%D0%B1%D0%B0%D1%80%D1%85%D0%B0%D0%BD%2C_%D1%81%D1%84%D0%B5%D1%80%D0%BE%D0%BF%D0%B0%D0%BD%D0%BE%D1%80%D0%B0%D0%BC%D0%B0_%281%29.jpg",
+      "sourceSha256": "9db5a78f1b24f95c87a5b5e99ff1b2e283faaa6805f03d4e1a68ac8fcd1ccf3b",
+      "sourceWidth": 14400,
+      "sourceHeight": 7200,
+      "width": 8192,
+      "height": 4096
+    },
+    {
+      "id": "assy-plateau",
+      "path": "assets/panoramas/assy-plateau.webp",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/4/47/%D0%95%D0%BD%D0%B1%D0%B5%D0%BA%D1%88%D0%B8%D0%BA%D0%B0%D0%B7%D0%B0%D1%85%D1%81%D0%BA%D0%B8%D0%B9_%D1%80%D0%B0%D0%B9%D0%BE%D0%BD%2C_%D0%BF%D0%BB%D0%B0%D1%82%D0%BE_%D0%90%D1%81%D1%81%D1%8B%2C_%D1%81%D1%84%D0%B5%D1%80%D0%BE%D0%BF%D0%B0%D0%BD%D0%BE%D1%80%D0%B0%D0%BC%D0%B0.jpg",
+      "sourceSha256": "8ccdf57c05bc94fd23f0e6ffa521eff177058beed521c94b377f9349475de803",
+      "sourceWidth": 14400,
+      "sourceHeight": 7200,
+      "width": 8192,
+      "height": 4096
+    },
+    {
+      "id": "kok-tobe",
+      "path": "assets/panoramas/kok-tobe.webp",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/b/b9/%D0%90%D0%BB%D0%BC%D0%B0%D1%82%D1%8B%2C_%D0%9A%D0%BE%D0%BA-%D0%A2%D0%BE%D0%B1%D0%B5%2C_%D1%81%D1%84%D0%B5%D1%80%D0%BE%D0%BF%D0%B0%D0%BD%D0%BE%D1%80%D0%B0%D0%BC%D0%B0_%281%29.jpg",
+      "sourceSha256": "608d542994e42cc125892a855edeb487eab020eb46aec20942465976180b20b2",
+      "sourceWidth": 14400,
+      "sourceHeight": 7200,
+      "width": 8192,
+      "height": 4096
+    },
+    {
+      "id": "ala-archa",
+      "path": "assets/panoramas/ala-archa.webp",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/b/ba/%D0%90%D0%BB%D0%B0-%D0%90%D1%80%D1%87%D0%B0%2C_%D1%81%D1%84%D0%B5%D1%80%D0%BE%D0%BF%D0%B0%D0%BD%D0%BE%D1%80%D0%B0%D0%BC%D0%B0.jpg",
+      "sourceSha256": "257e3234fac4a2eac81a8f738cf938ef82a813d25ef7205a92e5e4f164e766fb",
+      "sourceWidth": 14400,
+      "sourceHeight": 7200,
+      "width": 8192,
+      "height": 4096
+    },
+    {
+      "id": "fairytale-canyon",
+      "path": "assets/panoramas/fairytale-canyon.webp",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/c/c6/%D0%98%D1%81%D1%81%D1%8B%D0%BA-%D0%9A%D1%83%D0%BB%D1%8C%D1%81%D0%BA%D0%B0%D1%8F_%D0%BE%D0%B1%D0%BB%D0%B0%D1%81%D1%82%D1%8C%2C_%D0%BA%D0%B0%D0%BD%D1%8C%D0%BE%D0%BD_%D0%A1%D0%BA%D0%B0%D0%B7%D0%BA%D0%B0%2C_%D1%81%D1%84%D0%B5%D1%80%D0%BE%D0%BF%D0%B0%D0%BD%D0%BE%D1%80%D0%B0%D0%BC%D0%B0.jpg",
+      "sourceSha256": "d8d7271533ab187285c44fba4805e37945e44cb933a7979bafd39ec1d0565fb7",
+      "sourceWidth": 14400,
+      "sourceHeight": 7200,
+      "width": 8192,
+      "height": 4096
+    },
+    {
+      "id": "jeti-oguz",
+      "path": "assets/panoramas/jeti-oguz.webp",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/3/34/%D0%94%D0%B6%D0%B5%D1%82%D0%B8-%D0%9E%D0%B3%D1%83%D0%B7%2C_%D1%81%D1%84%D0%B5%D1%80%D0%BE%D0%BF%D0%B0%D0%BD%D0%BE%D1%80%D0%B0%D0%BC%D0%B0.jpg",
+      "sourceSha256": "dae788835ac220fc557413f41c51edcf12189ca57a9a598f119faf6e4a5b608a",
+      "sourceWidth": 14400,
+      "sourceHeight": 7200,
+      "width": 8192,
+      "height": 4096
+    },
+    {
+      "id": "tashkent",
+      "path": "assets/panoramas/tashkent.webp",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/8/83/360_panorama_near_State_Museum_of_History_of_Uzbekistan.jpg",
+      "sourceSha256": "8b2b366a28cc81f07e080a0eabe9d1906bac0fc86249783ab0e106b730bac67f",
+      "sourceWidth": 6528,
+      "sourceHeight": 3264,
+      "width": 6528,
+      "height": 3264
+    },
+    {
+      "id": "queensland",
+      "path": "assets/panoramas/queensland.webp",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/0/0f/Panorama_view_near_the_animal_nursery%2C_at_Bestbrook_Mountain_Resort_in_July_2018.jpg",
+      "sourceSha256": "ad879e78b106333427668bad49f491fa0c3f0d07e12197f275be978680e8522b",
+      "sourceWidth": 5660,
+      "sourceHeight": 2830,
+      "width": 5660,
+      "height": 2830
+    }
+  ]
+}
