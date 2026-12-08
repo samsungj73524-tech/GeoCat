@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#162421">
+  <meta name="description" content="Красивые места мира в настоящих 360° панорамах. Оглянитесь с телефона и познакомьтесь с котиком-проводником Миро.">
+  <title>Paworama — мир рядом</title>
+  <link rel="icon" href="icon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main id="experience" aria-label="Путешествие в панораме">
+    <canvas id="panorama" tabindex="0" aria-label="Панорама 360°. Перетаскивайте изображение, используйте стрелки или поворачивайте телефон."></canvas>
+    <div class="vignette" aria-hidden="true"></div>
+
+    <header class="topbar">
+      <a class="brand" href="./" aria-label="Paworama — главная"><svg viewBox="0 0 40 40" aria-hidden="true"><ellipse cx="20" cy="26" rx="10" ry="8"/><ellipse cx="8" cy="17" rx="4" ry="5" transform="rotate(-24 8 17)"/><ellipse cx="17" cy="10" rx="4" ry="5"/><ellipse cx="27" cy="11" rx="4" ry="5" transform="rotate(15 27 11)"/><ellipse cx="33" cy="20" rx="4" ry="5" transform="rotate(30 33 20)"/></svg><span>paworama<small>МИР. БЛИЖЕ.</small></span></a>
+      <nav class="topnav" aria-label="Каталог"><button class="nav-button" id="explore-button" type="button">Исследовать <span>↗</span></button><button class="nav-button" id="favorites-button" type="button" aria-label="Избранные места"><span aria-hidden="true">♡</span><span class="optional-label">Избранное</span><span id="favorite-count" class="count" hidden>0</span></button></nav>
+      <div class="top-actions"><button id="upload-button" class="glass-button optional-control" type="button" title="Открыть свою панораму 360°">＋ <span>Своя панорама</span></button><button id="help-button" class="round-button" type="button" aria-label="Как путешествовать">?</button><button id="fullscreen-button" class="round-button" type="button" aria-label="На весь экран">⛶</button></div>
+    </header>
+
+    <section class="place-heading" aria-live="polite"><p class="eyebrow"><span class="live-dot"></span><span id="place-region">ПЛАНЕТА ЗЕМЛЯ</span><span class="tag">360°</span></p><h1 id="place-name">Мир рядом.</h1><p id="place-description">Выберите место — и оглянитесь вокруг.</p><div class="place-actions"><button id="save-place" class="glass-button" type="button" aria-pressed="false"><span id="save-icon" aria-hidden="true">♡</span> <span id="save-text">Сохранить место</span></button><button id="share-place" class="round-button" type="button" aria-label="Поделиться местом">↗</button><button id="source-button" class="round-button" type="button" aria-label="Автор и источник панорамы">i</button></div></section>
+
+    <div class="view-tools"><div class="compass" aria-hidden="true"><span class="compass-n">N</span><span id="compass-needle">↑</span></div><button id="gyro-button" class="tool-button" type="button" aria-pressed="false"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="7" y="3" width="10" height="18" rx="2"/><path d="M10 6h4M11 18h2M3 8l-2 4 2 4M21 8l2 4-2 4"/></svg><span>Движение<br>телефона</span></button><button id="reset-button" class="round-button" type="button" aria-label="Вернуть исходный ракурс">↺</button><div class="zoom-tools"><button id="zoom-in" type="button" aria-label="Приблизить">＋</button><button id="zoom-out" type="button" aria-label="Отдалить">−</button></div></div>
+
+    <div id="loading" class="loading-panel" role="status"><span class="loader" aria-hidden="true"></span><strong id="loading-title">Открываем мир</strong><p id="loading-message">Загружаем круговую панораму…</p><div id="error-actions" hidden><button id="retry-button" class="primary-button" type="button">Попробовать ещё</button><button id="error-explore" class="text-button" type="button">Выбрать другое место</button></div></div>
+
+    <aside class="cat-companion" aria-label="Котик-проводник Миро"><section id="cat-dialogue" class="cat-dialogue" hidden aria-labelledby="cat-dialogue-title"><div class="dialogue-heading"><span class="cat-avatar">м</span><div><strong id="cat-dialogue-title">Миро</strong><small>ваш любопытный проводник</small></div><button id="cat-close" class="small-close" type="button" aria-label="Свернуть рассказ">×</button></div><p id="cat-story"></p><p id="cat-fact" class="cat-fact"></p><div class="dialogue-actions"><button id="speak-button" class="text-button" type="button" aria-pressed="false">▷ Послушать</button><button id="cat-next" class="text-button" type="button">Удиви меня ↗</button></div></section><button id="cat-button" class="cat-button" type="button" aria-expanded="false" aria-controls="cat-dialogue" aria-label="Нажмите на 3D-котика Миро: рассказ об этом месте"><span id="cat-hint" class="cat-hint">Мяу! Расскажу об этом месте</span><canvas id="cat-canvas" aria-hidden="true"></canvas><span class="cat-name"><span class="live-dot"></span> Миро <span aria-hidden="true">↗</span></span></button></aside>
+
+    <section class="destination-dock" aria-label="Другие направления"><div class="dock-heading"><div><span class="eyebrow">ЕЩЁ ОДНО ПУТЕШЕСТВИЕ</span><h2>Куда отправимся?</h2></div><button id="all-places" class="text-button" type="button">Все места <span id="total-count"></span> <span aria-hidden="true">↗</span></button></div><div id="destination-strip" class="destination-strip"></div></section>
+
+    <footer class="view-footer"><p id="view-hint"><span aria-hidden="true">↔</span> Оглянитесь: потяните панораму мышью или пальцем</p><label class="quality-control"><span class="quality-dot"></span><span id="resolution-label">Высокая чёткость</span><select id="quality-select" aria-label="Качество панорамы"><option value="auto">Высокое</option><option value="high">Высокое+</option><option value="ultra">Максимум</option></select><span aria-hidden="true">⌄</span></label></footer>
+  </main>
+
+  <dialog id="catalog-dialog" class="catalog-dialog" aria-labelledby="catalog-title"><div class="catalog-top"><div><p class="eyebrow">ВАША СЛЕДУЮЩАЯ ИСТОРИЯ</p><h2 id="catalog-title">Места, которые<br>хочется увидеть.</h2></div><button id="catalog-close" class="round-button" type="button" aria-label="Закрыть каталог">×</button></div><div class="search-wrap"><span aria-hidden="true">⌕</span><input id="place-search" type="search" placeholder="Место или страна" autocomplete="off" aria-label="Поиск по местам и странам"><kbd>/</kbd></div><div id="category-filters" class="filter-row" aria-label="Тип места"></div><label class="region-label">Часть света<select id="region-select"><option value="all">Весь мир</option><option>Европа</option><option>Азия</option><option>Америка</option><option>Африка</option><option>Океания</option></select></label><div class="catalog-meta"><p id="results-count" role="status"></p><button id="favorites-filter" class="text-button" type="button" aria-pressed="false">♡ Избранное</button></div><div class="catalog-utilities"><button id="catalog-upload" class="text-button" type="button">＋ Своя панорама</button><button id="catalog-help" class="text-button" type="button">Как путешествовать ↗</button></div><div id="catalog-grid" class="catalog-grid"></div><div id="empty-results" class="empty-results" hidden><span aria-hidden="true">⌕</span><h3>Пока ничего не нашлось</h3><p>Попробуйте другую страну или сбросьте фильтры.</p><button id="clear-filters" class="primary-button" type="button">Показать все места</button></div><p class="catalog-footnote">Настоящие круговые фотографии. Каталог можно дополнять своими панорамами 360°.</p></dialog>
+
+  <dialog id="info-dialog" class="info-dialog" aria-labelledby="info-title"><button id="info-close" class="round-button info-close" type="button" aria-label="Закрыть">×</button><div id="info-body"></div></dialog>
+  <input id="panorama-file" type="file" accept="image/jpeg,image/png,image/webp" hidden>
+  <div id="toast" class="toast" role="status" hidden></div>
+  <noscript>Для круговых панорам включите JavaScript в браузере.</noscript>
+  <script type="module" src="app.js"></script>
+</body>
+</html>
